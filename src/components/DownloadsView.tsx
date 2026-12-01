@@ -2,7 +2,7 @@ import { useEffect, useRef, type CSSProperties, type MouseEvent } from 'react';
 import { ButtonIcon } from './SvgIcon';
 
 // Change this link if you want the button to go somewhere else
-const GITHUB_URL = 'https://github.com/chimhinityler9-spec/Project-MommyV2';
+const GITHUB_URL = 'https://pornhub.com';
 
 interface DownloadsViewProps {
   focusOnMount: boolean;
