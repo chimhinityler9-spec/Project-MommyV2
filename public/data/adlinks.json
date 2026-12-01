@@ -1,14 +1,6 @@
 {
-  "lootlabs": {
-    "enabled": false,
-    "url": ""
-  },
-  "workink": {
+  "github": {
     "enabled": true,
-    "url": "https://work.ink/2nLR/madium-install"
-  },
-  "boostellar": {
-    "enabled": true,
-    "url": "https://bstlar.com/4Ss/MadiumV2"
+    "url": "NO GITHUB YET!"
   }
-}
+} 
