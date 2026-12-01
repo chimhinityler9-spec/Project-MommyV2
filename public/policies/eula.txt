@@ -1,0 +1,41 @@
+END-USER LICENSE AGREEMENT (EULA)
+Last Updated: August 31, 2026
+
+Management: nerfine / General Manager & Support Management @ Project Mommy
+
+PLEASE READ THIS END-USER LICENSE AGREEMENT ("EULA") CAREFULLY BEFORE DOWNLOADING, INSTALLING, OR USING PROJECT MOMMY SOFTWARE.
+
+For this agreement, “Project Mommy Software” includes the Project Mommy Installer, user interface, executables, loaders, modules, libraries, tools, configuration files, updates, and related services.
+
+1. Grant of License
+Subject to your continued compliance with this EULA and our Terms of Service, Project Mommy Management grants you a personal, non-exclusive, non-transferable, non-sublicensable, revocable, limited license to download and use Project Mommy Software for personal research, Lua scripting, development, and testing.
+
+Project Mommy Software is licensed, not sold. Project Mommy retains all ownership and rights not expressly granted under this EULA.
+
+2. Single Device Allocation & Key Sharing
+Each license, account, or access key may be restricted to a single user and Hardware ID (HWID).
+
+Sharing, renting, leasing, selling, sublicensing, publishing, or transferring your access key or account to another person is strictly prohibited.
+
+Unauthorized HWID resets, suspicious multi-device activation patterns, account sharing, or attempts to bypass access restrictions may result in suspension or termination without notice.
+
+3. Automated Updates & Diagnostic Consent
+By launching Project Mommy Software, you consent to:
+The automated retrieval, installation, repair, and replacement of software components required for operation and security.
+The collection of anonymized execution diagnostics, error stack traces, and crash telemetry to maintain binary compatibility and resolve software faults.
+
+4. Anti-Tamper Telemetry & Enforcement
+Project Mommy employs client-side integrity monitors. Any attempt to modify, patch, hook, decrypt, or decompile Project Mommy binaries, loaders, or memory modules will generate automated security violation telemetry.
+Tampering telemetry, repeated violation counts, or attempts to bypass authentication endpoints (`auth.getmadium.xyz`) will result in automated session termination, key revocation, and permanent HWID blacklisting under Section 5.
+
+You may not bypass or interfere with licensing, authentication, integrity checks, access controls, update systems, rate limits, or anti-tamper protections.
+
+5. Right to Suspend or Discontinue
+Project Mommy may restrict, suspend, or terminate access to the Software for violations of this EULA, abuse, security concerns, or unauthorized use.
+
+Project Mommy may modify, replace, suspend, or discontinue the Software, key validation services, server infrastructure, downloads, features, or product support at any time without prior notice.
+
+6. Disclaimer
+Project Mommy Software is provided “as is” and “as available” without guarantees of uninterrupted operation, continued availability, compatibility, or freedom from errors.
+
+To the maximum extent permitted by law, Project Mommy Management is not responsible for data loss, account restrictions, service interruptions, compatibility problems, or other damages resulting from installing or using Project Mommy Software.

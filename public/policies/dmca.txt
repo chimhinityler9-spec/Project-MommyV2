@@ -1,0 +1,19 @@
+Last Updated: August 4, 2026
+Management: nerfine / General Manager & Support Management @ Project Mommy
+
+Project Mommy Management respects intellectual property rights and expects its community members and software users to do the same.
+
+1. Proprietary Ownership & Intellectual Property Protection
+All Project Mommy components—including binaries (Project Mommy-Bootstrapper.exe, Project Mommy.exe, Loader.exe, Project Mommy-Module.dll), brand assets, graphical interfaces, and underlying codebases—are the exclusive intellectual property of Project Mommy Management.
+
+2. Reporting Intellectual Property Violations
+If you believe that Project Mommy software, website (getmadium.xyz), or official community platforms contain content or code that infringes upon your copyright, please submit a formal notification containing:
+Identification of the copyrighted work claimed to have been infringed.
+Identification of the allegedly infringing material and exact location (URL or channel reference).
+Contact information of the copyright holder or authorized representative.
+A statement affirming good faith belief that the use is unauthorized.
+A statement under penalty of perjury that the information provided is accurate.
+Send official notices directly to General Management (nerfine) through official support channels.
+
+3. Enforcement Against Infringing Parties & Cracks
+Unauthorized re-uploading, distribution of cracked binaries, host redirection, or stolen branding will be met with immediate copyright takedown notices, host blacklisting, access revocation, and legal remedies for commercial disparagement and copyright infringement.

@@ -1,0 +1,28 @@
+Copyright (c) 2026 Project Mommy Management. All Rights Reserved.
+Last Updated: August 4, 2026
+Management: nerfine / General Manager & Support Management @ Project Mommy
+
+1. Proprietary Software License & Intellectual Property
+Project Mommy (including Project Mommy-Bootstrapper.exe, Project Mommy.exe, Loader.exe, Project Mommy-Module.dll, luau-lsp.exe, and all associated binaries, graphics, and branding) is the exclusive intellectual property of Project Mommy Management.
+No Unauthorized Redistribution or Reverse Engineering: You may not decompile, disassemble, reverse engineer, modify, adapt, publish, rent, sell, or redistribute any part of this software or its core modules without explicit written permission from Project Mommy Management.
+Copyright Infringement: Unauthorized distribution, modification, or cracking of Project Mommy software or proprietary code constitutes copyright infringement under applicable local and international copyright laws and will be met with immediate access revocation and potential legal action.
+
+2. Commercialization, Reselling & License Policy
+Commercial distribution, license key reselling, and commercial monetization of Project Mommy software or access passes are strictly regulated.
+Explicit Management Approval Required: Reselling keys, access passes, subscriptions, or offering Project Mommy as a paid service is strictly prohibited unless explicitly authorized in writing by the software owners or General Management (nerfine).
+Unauthorized Vendors & Key Revocation: Purchasing Project Mommy access through unauthorized third-party resellers or unapproved vendors will result in the immediate revocation and deactivation of the license key without refund and a permanent blacklist from our server infrastructure (getmadium.xyz).
+
+3. Service Availability & Right to Discontinue ("As-Is" Provision)
+Project Mommy is provided on an "AS IS" and "AS AVAILABLE" basis, without warranties or guarantees of any kind, express or implied.
+Right to Discontinue Without Notice: Project Mommy may and can discontinue the software, key validation services, server infrastructure (getmadium.xyz), or product support at any given time, without prior notice or warning.
+No Financial Liability: Project Mommy Management, its developers, and staff shall not be held liable for any damages, losses, downtime, or service disruptions resulting from the temporary or permanent shutdown of the product or associated online services.
+
+4. Defamation, False Allegations & Public Misinformation Policy
+Project Mommy Management maintains a strict zero-tolerance policy against malicious misrepresentation, libel, slander, and the dissemination of unverified or fabricated security claims.
+Prohibition of False Malicious Claims: Publicly publishing, broadcasting, or spreading false claims stating that Project Mommy software contains Remote Access Trojans (RATs), spyware, credential stealers, or unauthorized malicious payloads—without providing reproducible, verifiable, and objective forensic evidence—is strictly prohibited.
+Legal Action & Remedies: Any individual, group, or entity that intentionally spreads false accusations, manipulated sandbox reports, or libelous claims intended to harm the reputation, operations, or standing of Project Mommy Management will be subject to immediate and permanent blacklist/ban from all Project Mommy services, infrastructure, and licenses; issuance of formal Cease and Desist (C&D) notices; and pursuit of legal remedies including civil litigation for defamation, commercial disparagement, and tortious interference, seeking monetary damages and injunctive relief to the maximum extent permitted by law.
+
+5. Transparent Verification & Security Inquiries
+Project Mommy Management publishes transparent behavioral scans, cryptographic file hashes, and network telemetry logs for independent verification. Any security inquiries or legitimate technical concerns must be submitted directly to General Management (nerfine) through official support channels before publishing public statements.
+
+By downloading, installing, executing, or using Project Mommy software, you acknowledge that you have read, understood, and agreed to be legally bound by these terms.

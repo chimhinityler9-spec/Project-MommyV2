@@ -1,0 +1,21 @@
+Last Updated: August 4, 2026
+Management: nerfine / General Manager & Support Management @ Project Mommy
+
+This Reseller Agreement governs all authorization, sales, and distribution rights for parties seeking to sell Project Mommy license keys or access passes.
+
+1. Explicit Authorization Requirement
+Selling, distributing, or commercializing Project Mommy access keys or passes is strictly prohibited without formal, written authorization signed by software owners or General Management (nerfine).
+Any unauthorized party attempting to resell access will have all generated keys revoked, transactions voided, and endpoints blacklisted.
+
+2. Authorized Vendor Responsibilities
+Authorized resellers must:
+Maintain transparent and accurate pricing aligned with official Project Mommy distribution guidelines.
+Verify customer eligibility and enforce Project Mommy Terms of Service within their distribution channels.
+Refrain from selling to blacklisted users or unauthorized third-party key marketplaces.
+Maintain direct communication with Owners for batch key allocations.
+
+3. Termination of Reseller Status
+Project Mommy Management reserves the right to revoke reseller authorization immediately at any time, with or without cause. Grounds for immediate termination include:
+Selling below approved pricing floors without consent.
+Facilitating key sharing or unauthorized redistribution.
+Engaging in fraudulent activity or payment chargebacks.

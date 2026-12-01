@@ -1,0 +1,14 @@
+{
+  "lootlabs": {
+    "enabled": false,
+    "url": ""
+  },
+  "workink": {
+    "enabled": true,
+    "url": "https://work.ink/2nLR/madium-install"
+  },
+  "boostellar": {
+    "enabled": true,
+    "url": "https://bstlar.com/4Ss/MadiumV2"
+  }
+}

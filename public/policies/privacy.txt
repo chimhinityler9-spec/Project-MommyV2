@@ -1,0 +1,37 @@
+Last Updated: August 31, 2026
+Management: nerfine / General Manager & Support Management @ Project Mommy
+
+This Privacy Policy explains how Project Mommy ("we", "us", or "our") collects, uses, and protects data when you use Project Mommy-Bootstrapper.exe, Project Mommy.exe, Loader.exe, Project Mommy-Module.dll, or associated endpoints (getmadium.xyz).
+
+1. Information We Collect
+We prioritize minimal data collection focused strictly on software operations, key verification, infrastructure protection, and application stability.
+* Hardware Identification (HWID): Standard cryptographic hashes generated from system component hardware IDs (e.g., CPU, motherboard, and disk serial numbers). This is used strictly for single-device license binding, session verification, and anti-abuse enforcement.
+* Network & Session Telemetry: Anonymized session IDs (`sessionId`), Key IDs (`kid`), IP addresses, and request timestamps generated during authentication, heartbeat updates, and update requests.
+* Runtime Diagnostic Metrics: Basic resource usage data collected during active sessions, including CPU usage percentage, memory consumption (MB), thread count, and application uptime.
+* Anti-Tamper & Security Telemetry: In the event of an integrity breach or unauthorized binary modification, the client logs security telemetry containing:
+  - Violation identifiers and trigger counters (`violation_name`, `violation_count`).
+  - Active runtime footprint and associated session metadata.
+  - Software version and timestamp.
+* Crash & Error Diagnostics: When an unhandled exception occurs, the client captures diagnostic crash reports strictly isolated to Project Mommy binaries and execution modules, including:
+  - Exception codes (e.g., `0xC0000005`) and memory exception addresses.
+  - Relative module stack frames (e.g., `Project Mommy.dll+<offset>`, `ntdll.dll+<offset>`).
+  - Application runtime statistics at the time of failure.
+
+2. Information We DO NOT Collect
+* Project Mommy does not read, collect, exfiltrate, or transmit:
+* Personal documents, local media, or system files.
+* Browser credentials, saved passwords, autofill data, or cookies from host browsers.
+* Discord tokens, account tokens, or external session keys.
+* Third-party process data outside of target testing environments.
+
+3. Data Usage & Retention
+Diagnostic telemetry and crash stack frames are used exclusively by developers to identify stability issues, resolve memory faults, and improve software reliability.
+Anti-tamper violation logs are processed to detect unauthorized patching, automated key sharing, and infrastructure abuse.
+Telemetry logs are periodically purged and stored securely on cloud backend endpoints (`auth.getmadium.xyz`).
+
+4. Data Security & Retention
+HWID hashes and authentication tokens are encrypted and stored on secure cloud backend endpoints.
+Logs are periodically purged and used strictly to prevent DDoS attacks, unauthorized key sharing, and unauthorized access attempts.
+
+5. Contact & Data Inquiries
+For privacy concerns or data inquiry requests, contact General Management (nerfine) through official community support channels.

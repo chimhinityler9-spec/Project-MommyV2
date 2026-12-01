@@ -1,0 +1,18 @@
+Last Updated: August 4, 2026
+Management: nerfine / General Manager & Support Management @ Project Mommy
+
+Project Mommy Management takes software integrity and security research seriously. We welcome responsible disclosures regarding vulnerabilities, memory safety issues, or infrastructure security bugs.
+
+1. Ethical Security Research & Scope
+In-Scope: Security vulnerabilities within getmadium.xyz web APIs, bootstrapper update chains, or client-side binary integrity flaws.
+Out-of-Scope: Distributed Denial of Service (DDoS) attacks against our servers, social engineering of staff members, or spamming API endpoints.
+
+2. Reporting Protocol & Safe Harbor
+If you discover a potential vulnerability:
+Report the issue privately to General Management (nerfine) via official support tickets.
+Include full details, steps to reproduce, and proof-of-concept (PoC) code where applicable.
+Allow management a minimum grace period of 14 business days to investigate and deploy patches before any public discussion.
+Safe Harbor Provision: If you follow these guidelines in good faith, Project Mommy Management will not take legal action or ban your account/keys regarding your discovery.
+
+3. Public Misinformation Prohibition
+Publicly releasing unverified exploit PoCs, publishing fabricated RAT claims, or broadcasting false vulnerability reports without coordinating with management violates our Terms of Service and will trigger legal remedies under our Anti-Defamation Policy.

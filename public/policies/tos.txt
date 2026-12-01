@@ -1,0 +1,76 @@
+Last Updated: August 31, 2026
+Management: nerfine / Manager & Support Management @ Project Mommy
+
+By downloading, installing, accessing, executing, or using Project Mommy (including Project Mommy-Bootstrapper.exe, Project Mommy.exe, Loader.exe, Project Mommy-Module.dll, and all associated binaries, services, and branding) or participating in official Project Mommy community spaces, you agree to be bound by the following Terms of Service and Legal Agreement. If you do not agree to these terms, do not use the software or remain in our community spaces.
+
+1. Classification & Scope of Software
+
+Project Mommy is explicitly classified as a Lua script execution and developer research environment. It is engineered exclusively for developers, scripters, and security researchers to test code, learn Luau scripting, and conduct educational reverse engineering.
+Permitted Use: Testing custom scripts in private sessions, learning Lua scripting and game development, building personal projects, educational research, and reverse engineering for learning purposes.
+Permitted Environments: Private servers, solo local testing sessions, or environments where you have explicit permission to execute custom code.
+
+2. Proprietary Software License & Intellectual Property
+
+Project Mommy and its associated components are the exclusive intellectual property of Project Mommy Management.
+No Unauthorized Redistribution or Reverse Engineering: You may not decompile, disassemble, reverse engineer, modify, adapt, publish, rent, sell, or redistribute any part of this software or its proprietary modules without explicit written permission from Project Mommy Management.
+Copyright Infringement: Unauthorized distribution, modification, or cracking of Project Mommy software or proprietary code constitutes copyright infringement under applicable local and international copyright laws and will result in immediate service blacklisting and potential legal action.
+
+3. Commercialization & Reselling Policy
+
+Commercial distribution, key reselling, and commercial monetization of Project Mommy licenses or services are strictly regulated.
+Owner & Management Authorization Required: Reselling keys, access passes, licenses, or offering Project Mommy as a paid service is strictly prohibited unless explicitly authorized in writing by the software owners or General Management (nerfine).
+Unapproved Vendors & Unauthorized Sales: Purchasing Project Mommy access through unauthorized third-party resellers or unapproved vendors will result in immediate revocation/deactivation of the license key without refund and a permanent blacklist from our server infrastructure (getmadium.xyz).
+
+4. Acceptable Use & Conduct Policy
+
+You agree to use Project Mommy responsibly and ethically. Misuse of this software that harms third parties or public gaming environments will not be tolerated.
+Prohibited Activities:
+Griefing & Exploiting: Using Project Mommy to grief, harass, disrupt gameplay, or gain unfair advantages in public servers.
+Malicious Scripting: Executing malicious code, stealer scripts, or unauthorized persistent backdoors.
+ToS Violations: Violating third-party Terms of Service in public environments using automated exploits.
+Unauthorized Reselling & Cracking: Selling unapproved keys, reverse engineering, cracking, or redistributing protected Project Mommy modules for unauthorized financial gain.
+Enforcement: Violations of these conduct standards will result in an immediate and permanent ban from the Project Mommy community, key revocation, and a permanent blacklist from our official service endpoints (getmadium.xyz).
+
+5. Software Architecture, Behavioral Telemetry & Integrity 
+
+To maintain software security, deliver automated updates, diagnose instability, and protect against intellectual property theft, Project Mommy utilizes low-level Windows APIs, client update chains, and automated diagnostic reporting. You acknowledge and accept the following architectural behaviors:
+
+A. Update Chain & Official File Delivery: The bootstrapper (Project Mommy-Bootstrapper.exe) fetches core binaries (Project Mommy.exe, Loader.exe, Project Mommy-Module.dll, luau-lsp.exe, and version manifests) strictly from our official domain (getmadium.xyz). Before updating, Project Mommy terminates its own running processes (Project Mommy.exe, Loader.exe) using standard process management tools (taskkill) to prevent file-lock errors.
+
+B. User Interface Engine: Project Mommy utilizes Microsoft EdgeWebView2 (Chromium engine) to render its application user interface. Local browser database files (such as Login Data or local storage caches generated under \wv2\EBWebView) are standard Chromium sandbox artifacts isolated entirely to Project Mommy's application folder. They contain zero external exfiltration or credential-harvesting logic.
+
+C. Anti-Analysis & IP Protection: To prevent automated stealing, unauthorized cracking, and competitor reverse engineering, Project Mommy checks virtual machine signatures (ACPI registry keys, system BIOS tables) and applies standard thread debugger hiding (NtSetInformationThreadHideFromDebugger). These operations are read-only / protection-level checks that do not modify, alter, or compromise the host operating system.
+
+D. Process Interaction & Memory Operations: In order to execute Lua scripts inside target environments, Project Mommy enumerates active processes (CreateToolhelp32Snapshot) and performs memory allocation (WriteProcessMemory) targeting specified client processes exclusively. Project Mommy does not hook, scan, or modify non-target system processes, security software, system LSASS binaries, or browser credentials.
+
+E. Anti-Tamper & Security Violations Telemetry: To protect the integrity of the execution environment and enforce licensing rules, Project Mommy logs automated violation telemetry upon detecting unauthorized patching, memory hooks, or debugging attempts. This data includes violation triggers (violation_name, violation_count), session and key identifiers (sessionId, kid), cryptographic hardware identifiers (hwid), client version, IP address, and runtime resource metrics (CPU usage, memory consumption, thread count, uptime).
+
+F. Diagnostics & Crash Reporting: In the event of an unhandled exception or software failure, Project Mommy collects diagnostic crash dumps strictly isolated to its own binary execution modules. Collected crash telemetry includes exception codes (such as 0xC0000005), memory exception addresses, relative stack frames (e.g., Project Mommy.dll, ntdll.dll), session identifiers, and runtime performance statistics at the time of failure to facilitate engine stability and bug resolution.
+
+6. Service Availability & Right to Discontinue ("As-Is" Provision)
+
+Project Mommy is provided on an "AS IS" and "AS AVAILABLE" basis, without warranties or guarantees of any kind, express or implied.
+Right to Discontinue Without Notice: Project Mommy may and can discontinue the software, key validation services, server infrastructure (getmadium.xyz), or product support at any given time, without prior notice or warning.
+No Financial Liability: Project Mommy Management, its developers, and staff shall not be held liable for any damages, losses, downtime, or service disruptions resulting from the temporary or permanent shutdown of the product or associated online services.
+
+7. Antivirus Flags & Defamation Policy
+
+A. Antivirus & Heuristic Flag Disclaimer: Due to the low-level nature of dynamic code execution, process memory writing, and commercial protector wrappers (such as VMProtect), Project Mommy may trigger heuristic flags (false positives) in antivirus software or automated sandbox environments. You acknowledge that heuristic behavioral flags do not inherently indicate malicious intent or Remote Access Trojan (RAT) functionality.
+
+B. Defamation, False Allegations & Public Misinformation Policy: Project Mommy Management maintains a strict zero-tolerance policy against malicious misrepresentation, libel, slander, and the dissemination of unverified or fabricated security claims.
+Prohibition of False Malicious Claims: Publicly publishing, broadcasting, or spreading false claims stating that Project Mommy software contains Remote Access Trojans (RATs), spyware, credential stealers, or unauthorized malicious payloads—without providing reproducible, verifiable, and objective forensic evidence—is strictly prohibited.
+Legal Action & Remedies: Any individual, group, or entity that intentionally spreads false accusations, manipulated sandbox reports, or libelous claims intended to harm the reputation, operations, or standing of Project Mommy Management will be subject to immediate and permanent blacklist/ban from all Project Mommy services, infrastructure, and licenses; issuance of formal Cease and Desist (C&D) notices; and pursuit of legal remedies including civil litigation for defamation, commercial disparagement, and tortious interference, seeking monetary damages and injunctive relief to the maximum extent permitted by law.
+
+8. Limitation of Liability & Disclaimers
+
+User Responsibility: You bear sole responsibility for how you use this tool. The developers, management (nerfine), and staff of this community do not condone, support, or take responsibility for any misuse, account bans, data loss, or game penalties incurred through the use of this software.
+Developer-First Environment: Our community and tools are provided to foster learning, research, and creativity in a developer-first environment.
+
+9. Community Standards & Escalation
+
+Discord Terms of Service & Community Rules: All members must abide by official Discord ToS and server rules at all times.
+Transparency & Support: Project Mommy Management publishes transparent behavioral scans, cryptographic file hashes, and network telemetry logs for independent verification. Any security inquiries or legitimate technical concerns must be submitted directly to management through official support channels (nerfine / General Manager) before publishing public statements.
+
+10. Modifications to Terms
+
+Project Mommy reserves the right to update or revise these Terms of Service at any time. Continued use of the software or presence within official Project Mommy community channels following updates constitutes full acceptance of the modified terms.

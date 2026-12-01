@@ -1,0 +1,19 @@
+# Project Mommy Environment API
+
+> Machine-readable API documentation for the Project Mommy Luau environment.
+
+Use the static retrieval API below instead of the human documentation interface at https://getmadium.net/docs/.
+
+## Retrieval API
+
+- [Retrieval instructions](https://getmadium.net/llm/README.md): Required workflow for agents.
+- [Search index](https://getmadium.net/llm/index.json): 527 functions with names, aliases, terms, summaries, and canonical resource paths.
+- [Full reference](https://getmadium.net/llms-full.txt): Complete API reference, for clients that cannot retrieve individual function resources.
+
+## Guides
+
+- [MCP server](https://getmadium.net/llm/libraries/mcp.md): Connect AI apps (Claude, Cursor, Codex and others) to Project Mommy; setup, permissions and the 38 MCP tools.
+
+## Human documentation
+
+- [Documentation UI](https://getmadium.net/docs/): Human-facing browsing interface; do not scrape it when the retrieval API is available.
