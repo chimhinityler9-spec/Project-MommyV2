@@ -1,5 +1,5 @@
 export const AD_LINKS_URL = '/data/adlinks.json';
-export const KEY_URL = 'https://app.getmadium.xyz/';
+export const KEY_URL = 'https://discord.gg/Qjt2mAW65X';
 export const TAGLINE = 'The #1 powerful scripting utility on the market.';
 
 export const POLICY_URLS = {
