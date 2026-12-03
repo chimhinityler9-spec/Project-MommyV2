@@ -1,6 +1,6 @@
 import { useEffect, useRef, type CSSProperties, type MouseEvent } from 'react';
 import { KEY_URL, POLICY_LABELS, TAGLINE } from '../lib/constants';
-import { fetchAdLinks, preloadShopLogos, type AppRoute } from '../lib/helpers';
+import { fetchAdLinks, type AppRoute } from '../lib/helpers';
 import { ButtonIcon, SvgIcon } from './SvgIcon';
 
 interface HomeViewProps {
@@ -11,12 +11,9 @@ interface HomeViewProps {
 
 export function HomeView({ isIntro, returnFrom, onNavigate }: HomeViewProps) {
   const downloadBtnRef = useRef<HTMLButtonElement>(null);
-  const shopLinkRef = useRef<HTMLAnchorElement>(null);
 
   useEffect(() => {
-    if (returnFrom === 'shop') {
-      shopLinkRef.current?.focus({ preventScroll: true });
-    } else if (returnFrom) {
+    if (returnFrom) {
       downloadBtnRef.current?.focus({ preventScroll: true });
     }
 
@@ -82,19 +79,6 @@ export function HomeView({ isIntro, returnFrom, onNavigate }: HomeViewProps) {
             aria-label="Discord"
           >
             <SvgIcon name="discord" />
-          </a>
-          <a
-            ref={shopLinkRef}
-            className="social-link"
-            data-brand="shop"
-            href="/shop/"
-            aria-label="Shop"
-            onClick={handleLinkClick('shop')}
-            onPointerEnter={preloadShopLogos}
-            onFocus={preloadShopLogos}
-            onTouchStart={preloadShopLogos}
-          >
-            <SvgIcon name="bag" />
           </a>
           <a
             className="social-link"
